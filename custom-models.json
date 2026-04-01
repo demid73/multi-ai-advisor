@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Mistral Large",
+    "icon": "🟣",
+    "enabled": false,
+    "apiKeyEnv": "MISTRAL_API_KEY",
+    "baseURL": "https://api.mistral.ai/v1",
+    "model": "mistral-large-latest",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "https://console.mistral.ai/"
+  },
+  {
+    "name": "DeepSeek V3",
+    "icon": "🔷",
+    "enabled": false,
+    "apiKeyEnv": "DEEPSEEK_API_KEY",
+    "baseURL": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "https://platform.deepseek.com/ — мощная и дешёвая модель"
+  },
+  {
+    "name": "DeepSeek R1",
+    "icon": "💎",
+    "enabled": false,
+    "apiKeyEnv": "DEEPSEEK_API_KEY",
+    "baseURL": "https://api.deepseek.com/v1",
+    "model": "deepseek-reasoner",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "DeepSeek R1 — модель с reasoning, отличная для сложных задач"
+  },
+  {
+    "name": "Cohere Command R+",
+    "icon": "🌊",
+    "enabled": false,
+    "apiKeyEnv": "COHERE_API_KEY",
+    "baseURL": "https://api.cohere.com/v1",
+    "model": "command-r-plus",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "https://dashboard.cohere.com/ — хорош для RAG и анализа"
+  },
+  {
+    "name": "Together Qwen 2.5 72B",
+    "icon": "🤝",
+    "enabled": false,
+    "apiKeyEnv": "TOGETHER_API_KEY",
+    "baseURL": "https://api.together.xyz/v1",
+    "model": "Qwen/Qwen2.5-72B-Instruct-Turbo",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "https://www.together.ai/ — мощные open-source модели"
+  },
+  {
+    "name": "Together Llama 3.1 405B",
+    "icon": "🦙",
+    "enabled": false,
+    "apiKeyEnv": "TOGETHER_API_KEY",
+    "baseURL": "https://api.together.xyz/v1",
+    "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "Самая большая открытая модель — 405 миллиардов параметров"
+  },
+  {
+    "name": "Fireworks Llama 3.3 70B",
+    "icon": "🎆",
+    "enabled": false,
+    "apiKeyEnv": "FIREWORKS_API_KEY",
+    "baseURL": "https://api.fireworks.ai/inference/v1",
+    "model": "accounts/fireworks/models/llama-v3p3-70b-instruct",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "https://fireworks.ai/ — быстрый инференс"
+  },
+  {
+    "name": "AI21 Jamba 1.5 Large",
+    "icon": "🧬",
+    "enabled": false,
+    "apiKeyEnv": "AI21_API_KEY",
+    "baseURL": "https://api.ai21.com/studio/v1",
+    "model": "jamba-1.5-large",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "_comment": "https://www.ai21.com/"
+  }
+]
